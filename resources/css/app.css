@@ -1,0 +1,48 @@
+@extends('layouts.app')
+
+@section('content')
+<!-- Hero Section -->
+<section style="background: var(--bg-dark); padding: 8rem 2rem 10rem; text-align: center;">
+    <div class="animate-up" style="max-width: 800px; margin: 0 auto;">
+        <h1 style="font-size: 4.5rem; font-weight: 800; margin-bottom: 1.5rem; letter-spacing: -2px; line-height: 1;">
+            Alquila la Moto de tus Sueños
+        </h1>
+        <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 3rem; line-height: 1.6;">
+            Experimenta la libertad en dos ruedas con nuestra flota premium de motocicletas de alta gama.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 1.5rem;">
+            <a href="{{ route('motos.public') }}" class="btn btn-primary">Ver Motos</a>
+            <a href="{{ route('rentar') }}" class="btn btn-outline">Rentar Ahora</a>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section style="padding-bottom: 8rem;">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+            <!-- Card 1 -->
+            <div style="background: var(--card-bg); padding: 3rem 2rem; border-radius: 20px; transition: 0.3s;">
+                <h3 style="color: var(--primary); font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Flota Premium</h3>
+                <p style="color: var(--text-muted); line-height: 1.6;">
+                    Desde deportivas hasta cruisers, tenemos lo mejor de Yamaha, BMW, y Ducati.
+                </p>
+            </div>
+            <!-- Card 2 -->
+            <div style="background: var(--card-bg); padding: 3rem 2rem; border-radius: 20px; transition: 0.3s;">
+                <h3 style="color: var(--primary); font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Seguridad Total</h3>
+                <p style="color: var(--text-muted); line-height: 1.6;">
+                    Todas nuestras rentas incluyen equipo de seguridad y seguro de cobertura amplia.
+                </p>
+            </div>
+            <!-- Card 3 -->
+            <div style="background: var(--card-bg); padding: 3rem 2rem; border-radius: 20px; transition: 0.3s;">
+                <h3 style="color: var(--primary); font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Soporte 24/7</h3>
+                <p style="color: var(--text-muted); line-height: 1.6;">
+                    Asistencia en carretera en cualquier momento para que nunca te detengas.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+@endsection
